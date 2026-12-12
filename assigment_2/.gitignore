@@ -1,0 +1,16 @@
+# Root rules cover environments, local settings, caches and temporary files.
+# Required final outputs and YOLO11n weights are deliberately included.
+*.mp4
+outputs/*
+!outputs/daylight_submission/
+!outputs/daylight_submission/annotated.mp4
+yolo26n.pt
+
+# Retain the submission recording and source clip used by the current tests.
+data/videos/*
+!data/videos/screencast-from-2026-12-10-20-26-27.mp4
+!data/videos/screencast-from-2026-12-10-20-26-27_short.mp4
+
+# Rebuildable prefix and empty creation log; JSON fixtures remain included.
+tests/fixtures/saved_video/inputs/
+tests/fixtures/saved_video/prefix_creation.log

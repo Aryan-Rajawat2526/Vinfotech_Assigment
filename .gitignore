@@ -1,0 +1,39 @@
+# Local Python environments and generated caches.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local settings; the reproducible examples are submission files.
+.env
+.env.*
+!.env.example
+
+# Editor, operating-system and incomplete-processing files.
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.tmp
+*.partial.mp4
+
+# Keep the small, executed-test logs delivered with the verification evidence.
+*.log
+!assigment_1/outputs/validation/tests.log
+!assigment_2/tests/fixtures/saved_video/tests.log
+!assigment_2/tests/fixtures/saved_video/after_short.log
+!assigment_2/tests/fixtures/saved_video/after_prefix.log

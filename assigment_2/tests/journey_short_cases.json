@@ -1,0 +1,1362 @@
+{
+  "source_file": "screencast-from-2026-12-10-20-26-27_short.mp4",
+  "basis": "All 33 previously recorded completed journeys individually reviewed against raw and annotated short-video frames in the Issue 2 audit, then rechecked after changes. Direction labels are visual; anchor rectangles are model-assisted baseline proposals. This is not a complete inventory of all physical vehicles or an independent benchmark.",
+  "complete_movement_inventory": false,
+  "detection_region_xyxy": [
+    0,
+    0,
+    1920,
+    1080
+  ],
+  "detection_frames": [],
+  "movements": [
+    {
+      "vehicle_id": "reviewed_short_1",
+      "description": "yellow school bus",
+      "entry_arm": "West",
+      "exit_arm": "East",
+      "anchors": [
+        {
+          "seconds": 30.867,
+          "box": [
+            77.24,
+            627.54,
+            618.97,
+            812.03
+          ]
+        },
+        {
+          "seconds": 33.2,
+          "box": [
+            825.53,
+            583.03,
+            1308.66,
+            737.81
+          ]
+        },
+        {
+          "seconds": 35.0,
+          "box": [
+            1370.05,
+            538.07,
+            1841.02,
+            695.5
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "east_sedan",
+      "description": "Silver sedan queued alongside the grey pickup, later turns South",
+      "entry_arm": "East",
+      "exit_arm": "South",
+      "anchors": [
+        {
+          "seconds": 0.0,
+          "box": [
+            1517.32,
+            573.51,
+            1681.32,
+            638.51
+          ]
+        },
+        {
+          "seconds": 28.0,
+          "box": [
+            1518.98,
+            574.89,
+            1687.5,
+            638.18
+          ]
+        },
+        {
+          "seconds": 36.467,
+          "box": [
+            1331.63,
+            585.54,
+            1504.58,
+            651.39
+          ]
+        },
+        {
+          "seconds": 41.6,
+          "box": [
+            1329.09,
+            585.61,
+            1503.42,
+            651.75
+          ]
+        },
+        {
+          "seconds": 50.4,
+          "box": [
+            1038.55,
+            635.17,
+            1185.01,
+            722.98
+          ]
+        },
+        {
+          "seconds": 52.133,
+          "box": [
+            944.61,
+            807.3,
+            1054.28,
+            946.15
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "east_pickup",
+      "description": "Grey pickup queued at the start, then East to West",
+      "entry_arm": "East",
+      "exit_arm": "West",
+      "anchors": [
+        {
+          "seconds": 0.0,
+          "box": [
+            1476.52,
+            528.91,
+            1620.9,
+            601.14
+          ]
+        },
+        {
+          "seconds": 28.4,
+          "box": [
+            1432.97,
+            536.94,
+            1578.85,
+            612.78
+          ]
+        },
+        {
+          "seconds": 31.0,
+          "box": [
+            1225.84,
+            552.53,
+            1425.24,
+            627.67
+          ]
+        },
+        {
+          "seconds": 34.333,
+          "box": [
+            268.95,
+            602.58,
+            515.96,
+            706.7
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_13",
+      "description": "white articulated truck",
+      "entry_arm": "South",
+      "exit_arm": "North",
+      "anchors": [
+        {
+          "seconds": 3.333,
+          "box": [
+            1059.19,
+            555.93,
+            1732.36,
+            1020.37
+          ]
+        },
+        {
+          "seconds": 5.867,
+          "box": [
+            722.24,
+            364.71,
+            986.57,
+            562.23
+          ]
+        },
+        {
+          "seconds": 7.733,
+          "box": [
+            595.31,
+            288.0,
+            770.41,
+            432.05
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_17",
+      "description": "black older sedan",
+      "entry_arm": "South",
+      "exit_arm": "East",
+      "anchors": [
+        {
+          "seconds": 5.933,
+          "box": [
+            1497.9,
+            728.7,
+            1630.55,
+            830.27
+          ]
+        },
+        {
+          "seconds": 7.0,
+          "box": [
+            1527.53,
+            659.53,
+            1665.71,
+            742.41
+          ]
+        },
+        {
+          "seconds": 7.467,
+          "box": [
+            1565.43,
+            615.11,
+            1741.49,
+            716.33
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_19",
+      "description": "bright green pickup",
+      "entry_arm": "North",
+      "exit_arm": "East",
+      "anchors": [
+        {
+          "seconds": 15.133,
+          "box": [
+            658.46,
+            432.67,
+            751.3,
+            506.22
+          ]
+        },
+        {
+          "seconds": 17.8,
+          "box": [
+            940.35,
+            547.04,
+            1128.14,
+            642.58
+          ]
+        },
+        {
+          "seconds": 19.933,
+          "box": [
+            1451.57,
+            592.28,
+            1679.74,
+            684.09
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_20",
+      "description": "silver SUV",
+      "entry_arm": "South",
+      "exit_arm": "North",
+      "anchors": [
+        {
+          "seconds": 8.267,
+          "box": [
+            1438.48,
+            883.97,
+            1692.02,
+            1035.94
+          ]
+        },
+        {
+          "seconds": 10.133,
+          "box": [
+            904.68,
+            529.84,
+            1015.4,
+            602.59
+          ]
+        },
+        {
+          "seconds": 11.333,
+          "box": [
+            741.83,
+            424.01,
+            825.26,
+            481.73
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_21",
+      "description": "black hatchback/sedan",
+      "entry_arm": "South",
+      "exit_arm": "East",
+      "anchors": [
+        {
+          "seconds": 10.0,
+          "box": [
+            1509.46,
+            749.89,
+            1631.95,
+            834.1
+          ]
+        },
+        {
+          "seconds": 11.2,
+          "box": [
+            1525.29,
+            664.72,
+            1623.55,
+            743.16
+          ]
+        },
+        {
+          "seconds": 11.8,
+          "box": [
+            1580.54,
+            641.15,
+            1685.47,
+            711.63
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "east_tan_pickup",
+      "description": "Tan pickup with matching bed canopy; queued before 20s, then turns South. Must not donate history to the dark SUV.",
+      "entry_arm": "East",
+      "exit_arm": "South",
+      "anchors": [
+        {
+          "seconds": 19,
+          "box": [
+            1714.07,
+            536.14,
+            1919.25,
+            614.68
+          ]
+        },
+        {
+          "seconds": 28,
+          "box": [
+            1712.5,
+            536.31,
+            1919.06,
+            614.72
+          ]
+        },
+        {
+          "seconds": 36.467,
+          "box": [
+            1570.91,
+            553.96,
+            1769.19,
+            634.29
+          ]
+        },
+        {
+          "seconds": 40,
+          "box": [
+            1561.01,
+            558.7,
+            1757.26,
+            637.14
+          ]
+        },
+        {
+          "seconds": 44,
+          "box": [
+            1561.41,
+            557.78,
+            1758.54,
+            634.8
+          ]
+        },
+        {
+          "seconds": 46,
+          "box": [
+            1561.77,
+            556.42,
+            1759.05,
+            634.8
+          ]
+        },
+        {
+          "seconds": 48.8,
+          "box": [
+            1530.11,
+            559.08,
+            1725.38,
+            637.24
+          ]
+        },
+        {
+          "seconds": 52,
+          "box": [
+            1161.09,
+            592.3,
+            1355.01,
+            692.58
+          ]
+        },
+        {
+          "seconds": 55.467,
+          "box": [
+            991.4,
+            910.34,
+            1196.35,
+            1080.0
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_25",
+      "description": "silver sedan",
+      "entry_arm": "North",
+      "exit_arm": "South",
+      "anchors": [
+        {
+          "seconds": 16.133,
+          "box": [
+            559.7,
+            439.04,
+            628.41,
+            493.39
+          ]
+        },
+        {
+          "seconds": 17.8,
+          "box": [
+            772.56,
+            624.03,
+            887.49,
+            715.61
+          ]
+        },
+        {
+          "seconds": 18.8,
+          "box": [
+            1030.95,
+            843.79,
+            1211.53,
+            995.89
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_31",
+      "description": "white commercial van; entry box overlaps adjacent pickup at 67-68s",
+      "entry_arm": "North",
+      "exit_arm": "East",
+      "anchors": [
+        {
+          "seconds": 67.4,
+          "box": [
+            695.01,
+            432.96,
+            795.36,
+            532.87
+          ]
+        },
+        {
+          "seconds": 73.8,
+          "box": [
+            720.06,
+            448.22,
+            826.53,
+            555.18
+          ]
+        },
+        {
+          "seconds": 79.533,
+          "box": [
+            1490.57,
+            571.22,
+            1710.58,
+            693.71
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_37",
+      "description": "white pickup with hood detail",
+      "entry_arm": "North",
+      "exit_arm": "South",
+      "anchors": [
+        {
+          "seconds": 66.467,
+          "box": [
+            597.77,
+            453.81,
+            699.66,
+            538.71
+          ]
+        },
+        {
+          "seconds": 69.133,
+          "box": [
+            728.68,
+            566.07,
+            862.28,
+            672.92
+          ]
+        },
+        {
+          "seconds": 71.2,
+          "box": [
+            962.13,
+            766.03,
+            1180.86,
+            947.45
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_39",
+      "description": "white coupe",
+      "entry_arm": "East",
+      "exit_arm": "West",
+      "anchors": [
+        {
+          "seconds": 33.0,
+          "box": [
+            1345.26,
+            557.75,
+            1472.05,
+            619.3
+          ]
+        },
+        {
+          "seconds": 34.933,
+          "box": [
+            837.26,
+            584.11,
+            1005.25,
+            655.47
+          ]
+        },
+        {
+          "seconds": 36.267,
+          "box": [
+            299.68,
+            630.41,
+            495.54,
+            705.68
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_40",
+      "description": "silver pickup",
+      "entry_arm": "North",
+      "exit_arm": "South",
+      "anchors": [
+        {
+          "seconds": 63.4,
+          "box": [
+            616.18,
+            471.23,
+            713.66,
+            545.74
+          ]
+        },
+        {
+          "seconds": 66.533,
+          "box": [
+            706.22,
+            552.94,
+            826.86,
+            652.25
+          ]
+        },
+        {
+          "seconds": 69.067,
+          "box": [
+            966.44,
+            780.73,
+            1171.43,
+            947.72
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_42",
+      "description": "black modern sedan",
+      "entry_arm": "West",
+      "exit_arm": "East",
+      "anchors": [
+        {
+          "seconds": 33.933,
+          "box": [
+            214.09,
+            722.45,
+            444.69,
+            816.03
+          ]
+        },
+        {
+          "seconds": 36.0,
+          "box": [
+            1033.72,
+            657.0,
+            1217.3,
+            732.32
+          ]
+        },
+        {
+          "seconds": 37.467,
+          "box": [
+            1548.43,
+            619.84,
+            1681.35,
+            690.51
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_43",
+      "description": "dark minivan",
+      "entry_arm": "North",
+      "exit_arm": "South",
+      "anchors": [
+        {
+          "seconds": 69.333,
+          "box": [
+            594.92,
+            464.34,
+            688.8,
+            545.71
+          ]
+        },
+        {
+          "seconds": 71.667,
+          "box": [
+            736.44,
+            582.43,
+            852.63,
+            688.56
+          ]
+        },
+        {
+          "seconds": 73.467,
+          "box": [
+            979.23,
+            802.83,
+            1168.02,
+            976.96
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_45",
+      "description": "dark loaded pickup towing flat trailer; trailer fragments require separate exclusion review",
+      "entry_arm": "West",
+      "exit_arm": "East",
+      "anchors": [
+        {
+          "seconds": 36.067,
+          "box": [
+            169.18,
+            697.28,
+            464.58,
+            817.91
+          ]
+        },
+        {
+          "seconds": 38.0,
+          "box": [
+            990.21,
+            627.43,
+            1226.75,
+            730.07
+          ]
+        },
+        {
+          "seconds": 39.4,
+          "box": [
+            1522.11,
+            602.36,
+            1674.58,
+            686.42
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_49",
+      "description": "black estate/SUV",
+      "entry_arm": "West",
+      "exit_arm": "South",
+      "anchors": [
+        {
+          "seconds": 40.067,
+          "box": [
+            301.34,
+            750.7,
+            563.73,
+            866.32
+          ]
+        },
+        {
+          "seconds": 41.267,
+          "box": [
+            589.86,
+            760.4,
+            840.63,
+            905.02
+          ]
+        },
+        {
+          "seconds": 41.867,
+          "box": [
+            709.57,
+            792.05,
+            947.93,
+            954.77
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_50",
+      "description": "second dark pickup",
+      "entry_arm": "West",
+      "exit_arm": "East",
+      "anchors": [
+        {
+          "seconds": 39.867,
+          "box": [
+            123.6,
+            685.77,
+            437.05,
+            808.34
+          ]
+        },
+        {
+          "seconds": 41.867,
+          "box": [
+            985.66,
+            619.86,
+            1222.27,
+            716.53
+          ]
+        },
+        {
+          "seconds": 43.267,
+          "box": [
+            1513.6,
+            580.35,
+            1713.06,
+            679.18
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_52",
+      "description": "dark grey sedan initially occluded by traffic lights",
+      "entry_arm": "North",
+      "exit_arm": "South",
+      "anchors": [
+        {
+          "seconds": 63.133,
+          "box": [
+            503.29,
+            513.03,
+            589.36,
+            576.3
+          ]
+        },
+        {
+          "seconds": 65.667,
+          "box": [
+            599.89,
+            615.15,
+            703.99,
+            699.12
+          ]
+        },
+        {
+          "seconds": 67.533,
+          "box": [
+            818.22,
+            860.12,
+            983.98,
+            1008.52
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_54",
+      "description": "black crossover beside the tow truck",
+      "entry_arm": "South",
+      "exit_arm": "North",
+      "anchors": [
+        {
+          "seconds": 63.4,
+          "box": [
+            1365.75,
+            792.93,
+            1479.24,
+            898.88
+          ]
+        },
+        {
+          "seconds": 66.467,
+          "box": [
+            979.41,
+            577.85,
+            1086.93,
+            650.25
+          ]
+        },
+        {
+          "seconds": 68.667,
+          "box": [
+            781.43,
+            442.22,
+            832.47,
+            492.47
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_57",
+      "description": "white crew-cab pickup",
+      "entry_arm": "West",
+      "exit_arm": "East",
+      "anchors": [
+        {
+          "seconds": 44.2,
+          "box": [
+            168.44,
+            687.6,
+            496.7,
+            811.94
+          ]
+        },
+        {
+          "seconds": 46.467,
+          "box": [
+            1008.53,
+            622.22,
+            1261.82,
+            722.06
+          ]
+        },
+        {
+          "seconds": 48.067,
+          "box": [
+            1480.89,
+            589.21,
+            1699.81,
+            679.68
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "south_tow_truck",
+      "description": "Red/black flatbed tow truck; treat cab and bed as one vehicle",
+      "entry_arm": "South",
+      "exit_arm": "West",
+      "anchors": [
+        {
+          "seconds": 47.8,
+          "box": [
+            1293.82,
+            855.4,
+            1688.91,
+            1080.0
+          ]
+        },
+        {
+          "seconds": 68.0,
+          "box": [
+            1187.92,
+            783.39,
+            1636.21,
+            1080.0
+          ]
+        },
+        {
+          "seconds": 74.0,
+          "box": [
+            888.91,
+            638.86,
+            1250.37,
+            840.94
+          ]
+        },
+        {
+          "seconds": 76.0,
+          "box": [
+            335.71,
+            588.8,
+            764.05,
+            715.38
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "east_dark_suv",
+      "description": "Dark SUV passing the queued tan pickup around 48.133s; continues West, separate from the pickup.",
+      "entry_arm": "East",
+      "exit_arm": "West",
+      "anchors": [
+        {
+          "seconds": 48.4,
+          "box": [
+            1438.0,
+            540.24,
+            1602.35,
+            612.11
+          ]
+        },
+        {
+          "seconds": 48.8,
+          "box": [
+            1329.25,
+            547.18,
+            1495.57,
+            614.35
+          ]
+        },
+        {
+          "seconds": 50,
+          "box": [
+            954.66,
+            556.11,
+            1137.46,
+            645.13
+          ]
+        },
+        {
+          "seconds": 51,
+          "box": [
+            596.15,
+            589.38,
+            794.51,
+            678.62
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_67",
+      "description": "white Volvo estate",
+      "entry_arm": "East",
+      "exit_arm": "South",
+      "anchors": [
+        {
+          "seconds": 53.933,
+          "box": [
+            1422.34,
+            566.73,
+            1594.55,
+            641.96
+          ]
+        },
+        {
+          "seconds": 56.0,
+          "box": [
+            1078.31,
+            629.05,
+            1232.62,
+            738.02
+          ]
+        },
+        {
+          "seconds": 57.533,
+          "box": [
+            962.96,
+            786.59,
+            1079.7,
+            953.54
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_68",
+      "description": "white pickup",
+      "entry_arm": "East",
+      "exit_arm": "North",
+      "anchors": [
+        {
+          "seconds": 54.467,
+          "box": [
+            1253.98,
+            528.84,
+            1449.64,
+            595.26
+          ]
+        },
+        {
+          "seconds": 56.6,
+          "box": [
+            913.86,
+            490.03,
+            1067.93,
+            555.58
+          ]
+        },
+        {
+          "seconds": 58.133,
+          "box": [
+            768.81,
+            430.02,
+            869.18,
+            492.13
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_71",
+      "description": "silver crossover",
+      "entry_arm": "East",
+      "exit_arm": "South",
+      "anchors": [
+        {
+          "seconds": 56.4,
+          "box": [
+            1456.0,
+            571.45,
+            1616.81,
+            643.92
+          ]
+        },
+        {
+          "seconds": 58.467,
+          "box": [
+            1082.48,
+            639.3,
+            1221.01,
+            743.52
+          ]
+        },
+        {
+          "seconds": 59.867,
+          "box": [
+            1030.12,
+            782.58,
+            1139.39,
+            927.6
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_73",
+      "description": "white minivan",
+      "entry_arm": "East",
+      "exit_arm": "South",
+      "anchors": [
+        {
+          "seconds": 58.733,
+          "box": [
+            1462.39,
+            567.47,
+            1636.74,
+            646.69
+          ]
+        },
+        {
+          "seconds": 60.8,
+          "box": [
+            1081.69,
+            641.47,
+            1238.85,
+            752.74
+          ]
+        },
+        {
+          "seconds": 62.2,
+          "box": [
+            1003.91,
+            760.41,
+            1119.46,
+            922.62
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "south_suv",
+      "description": "Black SUV approaches beside the tow truck and continues North",
+      "entry_arm": "South",
+      "exit_arm": "North",
+      "anchors": [
+        {
+          "seconds": 69.067,
+          "box": [
+            1489.09,
+            892.49,
+            1715.31,
+            1023.69
+          ]
+        },
+        {
+          "seconds": 71.0,
+          "box": [
+            1189.04,
+            693.21,
+            1342.94,
+            783.02
+          ]
+        },
+        {
+          "seconds": 72.0,
+          "box": [
+            1047.83,
+            601.24,
+            1172.16,
+            684.85
+          ]
+        },
+        {
+          "seconds": 74.0,
+          "box": [
+            817.02,
+            461.99,
+            899.28,
+            522.72
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_82",
+      "description": "white pickup with bed cargo",
+      "entry_arm": "South",
+      "exit_arm": "North",
+      "anchors": [
+        {
+          "seconds": 73.933,
+          "box": [
+            1345.54,
+            782.03,
+            1602.4,
+            948.89
+          ]
+        },
+        {
+          "seconds": 76.067,
+          "box": [
+            929.92,
+            524.29,
+            1062.52,
+            610.61
+          ]
+        },
+        {
+          "seconds": 77.6,
+          "box": [
+            748.59,
+            418.91,
+            843.84,
+            488.21
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_89",
+      "description": "silver full-size SUV",
+      "entry_arm": "North",
+      "exit_arm": "South",
+      "anchors": [
+        {
+          "seconds": 96.067,
+          "box": [
+            570.35,
+            427.45,
+            636.53,
+            498.36
+          ]
+        },
+        {
+          "seconds": 97.867,
+          "box": [
+            764.38,
+            582.35,
+            883.07,
+            703.61
+          ]
+        },
+        {
+          "seconds": 99.067,
+          "box": [
+            1007.01,
+            795.2,
+            1196.55,
+            973.0
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_93",
+      "description": "black pickup",
+      "entry_arm": "South",
+      "exit_arm": "North",
+      "anchors": [
+        {
+          "seconds": 79.867,
+          "box": [
+            1395.6,
+            835.58,
+            1668.36,
+            1020.0
+          ]
+        },
+        {
+          "seconds": 81.8,
+          "box": [
+            906.56,
+            526.71,
+            1037.84,
+            608.01
+          ]
+        },
+        {
+          "seconds": 83.133,
+          "box": [
+            742.57,
+            421.9,
+            834.4,
+            486.42
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "reviewed_short_104",
+      "description": "silver sedan",
+      "entry_arm": "South",
+      "exit_arm": "East",
+      "anchors": [
+        {
+          "seconds": 92.533,
+          "box": [
+            1495.29,
+            733.17,
+            1620.6,
+            829.35
+          ]
+        },
+        {
+          "seconds": 93.667,
+          "box": [
+            1518.16,
+            663.48,
+            1636.14,
+            746.22
+          ]
+        },
+        {
+          "seconds": 94.267,
+          "box": [
+            1569.12,
+            634.1,
+            1723.01,
+            713.54
+          ]
+        }
+      ]
+    }
+  ],
+  "wait_checks": [
+    {
+      "vehicle_id": "east_pickup",
+      "expected_censored": true
+    },
+    {
+      "vehicle_id": "east_sedan",
+      "expected_censored": true
+    },
+    {
+      "vehicle_id": "east_tan_pickup",
+      "first_stop_window_seconds": [
+        10.5,
+        11.5
+      ],
+      "crossing_window_seconds": [
+        50,
+        51
+      ],
+      "basis": "Raw 10.5/11.5/12.5s frames bracket stopping; raw 50/50.5/51s frames bracket the configured bottom-centre measurement crossing. Coarse development check, not exact front-bumper timing."
+    }
+  ],
+  "queue_samples": [
+    {
+      "arm": "East",
+      "seconds": 10,
+      "minimum_visible_stopped": 2
+    },
+    {
+      "arm": "East",
+      "seconds": 20,
+      "minimum_visible_stopped": 3
+    },
+    {
+      "arm": "East",
+      "seconds": 40,
+      "minimum_visible_stopped": 1
+    },
+    {
+      "arm": "East",
+      "seconds": 42.4,
+      "minimum_visible_stopped": 1
+    },
+    {
+      "arm": "East",
+      "seconds": 44,
+      "minimum_visible_stopped": 1
+    },
+    {
+      "arm": "East",
+      "seconds": 46,
+      "minimum_visible_stopped": 1
+    },
+    {
+      "arm": "North",
+      "seconds": 55,
+      "minimum_visible_stopped": 5
+    },
+    {
+      "arm": "South",
+      "seconds": 55,
+      "minimum_visible_stopped": 2
+    },
+    {
+      "arm": "West",
+      "seconds": 10,
+      "minimum_visible_stopped": 1
+    }
+  ],
+  "excluded_vehicles": [],
+  "limits": [
+    "Previously recorded journeys only; additional missed vehicles are not comprehensively labelled.",
+    "Model-assisted anchor boxes; no independent detector precision/recall or all-frame identity measurement.",
+    "The known flatbed tow fragment remains an identity limitation unless separately validated.",
+    "Queue snapshots are lower bounds; exact full-video waiting times are unmeasured."
+  ]
+}

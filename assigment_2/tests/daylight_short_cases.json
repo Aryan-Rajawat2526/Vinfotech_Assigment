@@ -1,0 +1,237 @@
+{
+  "source_file": "screencast-from-2026-12-10-20-26-27_short.mp4",
+  "basis": "Targeted physical identities manually reviewed on this exact raw MP4. Box coordinates use saved proposals reviewed against the raw frames. Development regression cases only; not an independent benchmark or full vehicle inventory.",
+  "complete_movement_inventory": false,
+  "detection_region_xyxy": [
+    0,
+    0,
+    1920,
+    1080
+  ],
+  "detection_frames": [],
+  "movements": [
+    {
+      "vehicle_id": "east_pickup",
+      "description": "Grey pickup queued at the start, then East to West",
+      "entry_arm": "East",
+      "exit_arm": "West",
+      "anchors": [
+        {
+          "seconds": 0.0,
+          "box": [
+            1476.52,
+            528.91,
+            1620.9,
+            601.14
+          ]
+        },
+        {
+          "seconds": 28.4,
+          "box": [
+            1432.97,
+            536.94,
+            1578.85,
+            612.78
+          ]
+        },
+        {
+          "seconds": 31.0,
+          "box": [
+            1225.84,
+            552.53,
+            1425.24,
+            627.67
+          ]
+        },
+        {
+          "seconds": 34.333,
+          "box": [
+            268.95,
+            602.58,
+            515.96,
+            706.7
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "east_sedan",
+      "description": "Silver sedan queued alongside the grey pickup, later turns South",
+      "entry_arm": "East",
+      "exit_arm": "South",
+      "anchors": [
+        {
+          "seconds": 0.0,
+          "box": [
+            1517.32,
+            573.51,
+            1681.32,
+            638.51
+          ]
+        },
+        {
+          "seconds": 28.0,
+          "box": [
+            1518.98,
+            574.89,
+            1687.5,
+            638.18
+          ]
+        },
+        {
+          "seconds": 36.467,
+          "box": [
+            1331.63,
+            585.54,
+            1504.58,
+            651.39
+          ]
+        },
+        {
+          "seconds": 41.6,
+          "box": [
+            1329.09,
+            585.61,
+            1503.42,
+            651.75
+          ]
+        },
+        {
+          "seconds": 50.4,
+          "box": [
+            1038.55,
+            635.17,
+            1185.01,
+            722.98
+          ]
+        },
+        {
+          "seconds": 52.133,
+          "box": [
+            944.61,
+            807.3,
+            1054.28,
+            946.15
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "south_tow_truck",
+      "description": "Red/black flatbed tow truck; treat cab and bed as one vehicle",
+      "entry_arm": "South",
+      "exit_arm": "West",
+      "anchors": [
+        {
+          "seconds": 47.8,
+          "box": [
+            1293.82,
+            855.4,
+            1688.91,
+            1080.0
+          ]
+        },
+        {
+          "seconds": 68.0,
+          "box": [
+            1187.92,
+            783.39,
+            1636.21,
+            1080.0
+          ]
+        },
+        {
+          "seconds": 74.0,
+          "box": [
+            888.91,
+            638.86,
+            1250.37,
+            840.94
+          ]
+        },
+        {
+          "seconds": 76.0,
+          "box": [
+            335.71,
+            588.8,
+            764.05,
+            715.38
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "south_suv",
+      "description": "Black SUV approaches beside the tow truck and continues North",
+      "entry_arm": "South",
+      "exit_arm": "North",
+      "anchors": [
+        {
+          "seconds": 69.067,
+          "box": [
+            1489.09,
+            892.49,
+            1715.31,
+            1023.69
+          ]
+        },
+        {
+          "seconds": 71.0,
+          "box": [
+            1189.04,
+            693.21,
+            1342.94,
+            783.02
+          ]
+        },
+        {
+          "seconds": 72.0,
+          "box": [
+            1047.83,
+            601.24,
+            1172.16,
+            684.85
+          ]
+        },
+        {
+          "seconds": 74.0,
+          "box": [
+            817.02,
+            461.99,
+            899.28,
+            522.72
+          ]
+        }
+      ]
+    }
+  ],
+  "wait_checks": [
+    {
+      "vehicle_id": "east_pickup",
+      "expected_censored": true
+    },
+    {
+      "vehicle_id": "east_sedan",
+      "expected_censored": true
+    }
+  ],
+  "queue_samples": [
+    {
+      "arm": "East",
+      "seconds": 10,
+      "minimum_visible_stopped": 2
+    },
+    {
+      "arm": "East",
+      "seconds": 20,
+      "minimum_visible_stopped": 2
+    }
+  ],
+  "excluded_vehicles": [],
+  "limits": [
+    "Only four selected journeys; other vehicle counts are unscored.",
+    "No frame-level detection ground truth or complete queue/wait timings.",
+    "Anchors are sparse and model-assisted; between-anchor identity accuracy is unmeasured.",
+    "Initial East waits are censored because both vehicles are already queued in the first frame."
+  ]
+}

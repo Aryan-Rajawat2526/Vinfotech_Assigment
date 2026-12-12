@@ -1,0 +1,44 @@
+Analytics window: full recording
+Analysed 10.0s; completed traversals: 2
+Analysed 20.0s; completed traversals: 6
+Analysed 30.0s; completed traversals: 6
+Analysed 40.0s; completed traversals: 11
+Analysed 50.0s; completed traversals: 14
+Analysed 60.0s; completed traversals: 20
+Analysed 70.0s; completed traversals: 24
+Analysed 80.0s; completed traversals: 30
+Analysed 90.0s; completed traversals: 31
+
+Completed traversals by entry arm
+  North : 8
+  South : 10
+  East  : 9
+  West  : 6
+
+Turning matrix: rows = entry, columns = exit
+             North    South     East     West
+North            0        6        2        0
+South            6        0        3        1
+East             1        5        0        3
+West             0        1        5        0
+
+Queue/wait measurements (independent of tracking)
+
+Arm       Max queue*   Average wait   Maximum wait   Wait samples
+North              5         20.96s         20.96s              1
+South              2         25.15s         25.15s              1
+East               3         39.17s         39.17s              1
+West               1    unavailable    unavailable              0
+* Visible queues of vehicles subsequently observed entering the junction; incomplete/off-camera queues make these lower bounds.
+UNKNOWN gaps are excluded. Valid waits with unresolved traversal remain in JSON, outside these averages.
+Legacy arms/track measurements remain in JSON for compatibility; queue_wait_measurements is the new measurement report.
+
+Decoded 2992 frames; 99.733s; nominal 30.000 FPS; analysed at 15 FPS; output at 30 FPS.
+Completed: 33; excluded/incomplete tracks: 80.
+Processing wall time (CPU): 158.554s; detector inferences: 1477.
+Compressed/repeated sampled pictures skipped: 19.
+DEVELOPMENT INPUT: daylight, 10–15 minutes and three verified full cycles are required for submission.
+  Limitation: Run the separate manual-label validator for scoped accuracy; this JSON is not ground truth.
+  Limitation: Queue counts require observed junction entry and cannot include vehicles outside the view.
+  Limitation: Bottom-centre box positions and manually configured stop lines approximate vehicle crossings.
+Outputs: /home/hp/Desktop/assigment/vinfotech_cv_submission/assigment_2/outputs/saved_video_regressions_gnhlqgn6/after_short

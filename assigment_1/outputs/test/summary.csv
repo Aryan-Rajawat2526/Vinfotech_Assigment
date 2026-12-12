@@ -1,0 +1,7 @@
+image,verdict,inspection_status,faults,seconds,annotation,error_code,error
+test_01.png,NOT OK,complete,Output gear washer and nut assembly: missing_or_misplaced,0.3246,test_01.png.annotated.png,,
+test_02.png,OK,complete,,0.382,test_02.png.annotated.png,,
+test_03.png,OK,complete,,0.3819,test_03.png.annotated.png,,
+test_04.png,NOT OK,complete,Idler gear circlip: missing_or_misplaced,0.3277,test_04.png.annotated.png,,
+test_05.png,OK,complete,,0.3283,test_05.png.annotated.png,,
+test_06.png,NOT OK,complete,Middle (idler) gear: missing_or_misplaced; Idler gear circlip: missing_or_misplaced,0.3515,test_06.png.annotated.png,,

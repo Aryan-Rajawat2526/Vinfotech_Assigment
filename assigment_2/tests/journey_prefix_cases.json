@@ -1,0 +1,438 @@
+{
+  "source_file": "daylight_prefix_80s.mp4",
+  "basis": "Six physical vehicles reviewed in the original full recording and its lossless 80-second prefix: van/SUV/box-truck separation, West-to-North Jeep, stationary North car and South-to-East school bus. Model-assisted anchor rectangles checked on raw footage. Development regressions only, not a complete inventory.",
+  "complete_movement_inventory": false,
+  "detection_region_xyxy": [
+    0,
+    0,
+    1920,
+    1080
+  ],
+  "detection_frames": [],
+  "movements": [
+    {
+      "vehicle_id": "delivery_van",
+      "description": "White delivery van with side lettering; distinct from the taller white box truck",
+      "entry_arm": "East",
+      "exit_arm": "South",
+      "anchors": [
+        {
+          "seconds": 16.6,
+          "box": [
+            1593.11,
+            549.08,
+            1789.01,
+            635.26
+          ]
+        },
+        {
+          "seconds": 60,
+          "box": [
+            1554.81,
+            555.22,
+            1764.73,
+            637.43
+          ]
+        },
+        {
+          "seconds": 66.533,
+          "box": [
+            1296.37,
+            566.06,
+            1521.28,
+            658.73
+          ]
+        },
+        {
+          "seconds": 67,
+          "box": [
+            1296.56,
+            557.65,
+            1495.86,
+            652.09
+          ]
+        },
+        {
+          "seconds": 69,
+          "box": [
+            1230.18,
+            565.98,
+            1450.29,
+            663.75
+          ]
+        },
+        {
+          "seconds": 70,
+          "box": [
+            1207.82,
+            564.59,
+            1430.75,
+            664.14
+          ]
+        },
+        {
+          "seconds": 75,
+          "box": [
+            888.31,
+            672.56,
+            1015.49,
+            835.44
+          ]
+        },
+        {
+          "seconds": 76,
+          "box": [
+            903.26,
+            767.41,
+            1046.03,
+            976.19
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "grey_suv",
+      "description": "Grey SUV approaching behind the delivery van; separate physical vehicle",
+      "entry_arm": "East",
+      "exit_arm": "South",
+      "anchors": [
+        {
+          "seconds": 60,
+          "box": [
+            1839.01,
+            548.48,
+            1919.58,
+            614.62
+          ]
+        },
+        {
+          "seconds": 65,
+          "box": [
+            1716.43,
+            557.25,
+            1876.75,
+            622.53
+          ]
+        },
+        {
+          "seconds": 66.533,
+          "box": [
+            1655.55,
+            562.05,
+            1794.83,
+            623.46
+          ]
+        },
+        {
+          "seconds": 67,
+          "box": [
+            1632.14,
+            560.09,
+            1790.86,
+            631.48
+          ]
+        },
+        {
+          "seconds": 68,
+          "box": [
+            1624.45,
+            564.71,
+            1763.79,
+            634.44
+          ]
+        },
+        {
+          "seconds": 70,
+          "box": [
+            1539.53,
+            567.09,
+            1701.83,
+            636.17
+          ]
+        },
+        {
+          "seconds": 75,
+          "box": [
+            1269.63,
+            583.8,
+            1438.8,
+            655.52
+          ]
+        },
+        {
+          "seconds": 78.667,
+          "box": [
+            988.62,
+            790.09,
+            1101.67,
+            938.23
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "white_box_truck",
+      "description": "Tall white box truck behind the delivery van; continues straight to West",
+      "entry_arm": "East",
+      "exit_arm": "West",
+      "anchors": [
+        {
+          "seconds": 66.533,
+          "box": [
+            1459.77,
+            500.61,
+            1672.83,
+            606.86
+          ]
+        },
+        {
+          "seconds": 67,
+          "box": [
+            1399.27,
+            506.31,
+            1577.72,
+            611.76
+          ]
+        },
+        {
+          "seconds": 69,
+          "box": [
+            894.27,
+            528.04,
+            1126.12,
+            649.49
+          ]
+        },
+        {
+          "seconds": 70,
+          "box": [
+            558.53,
+            544.48,
+            810.88,
+            684.78
+          ]
+        },
+        {
+          "seconds": 71,
+          "box": [
+            96.01,
+            574.98,
+            386.15,
+            722.42
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "west_jeep",
+      "description": "Black Jeep with rear spare tyre, West to North, originally split into baseline canonical IDs 4 and 20.",
+      "entry_arm": "West",
+      "exit_arm": "North",
+      "anchors": [
+        {
+          "seconds": 0.0,
+          "box": [
+            0.0,
+            675.91,
+            200.34,
+            785.68
+          ]
+        },
+        {
+          "seconds": 1.6,
+          "box": [
+            424.1,
+            636.68,
+            625.69,
+            730.14
+          ]
+        },
+        {
+          "seconds": 3.667,
+          "box": [
+            822.63,
+            528.63,
+            915.86,
+            609.37
+          ]
+        },
+        {
+          "seconds": 4.467,
+          "box": [
+            835.51,
+            488.55,
+            910.73,
+            554.42
+          ]
+        },
+        {
+          "seconds": 5.267,
+          "box": [
+            788.11,
+            450.91,
+            871.63,
+            515.87
+          ]
+        },
+        {
+          "seconds": 6.2,
+          "box": [
+            726.09,
+            410.73,
+            803.19,
+            466.3
+          ]
+        },
+        {
+          "seconds": 7.4,
+          "box": [
+            661.88,
+            367.62,
+            719.47,
+            412.99
+          ]
+        }
+      ]
+    },
+    {
+      "vehicle_id": "south_school_bus",
+      "description": "Yellow school bus, South to East; its long box crosses the exit while entry is still pending.",
+      "entry_arm": "South",
+      "exit_arm": "East",
+      "anchors": [
+        {
+          "seconds": 0.0,
+          "box": [
+            1483.67,
+            699.77,
+            1919.73,
+            1017.98
+          ]
+        },
+        {
+          "seconds": 5.467,
+          "box": [
+            1484.5,
+            583.65,
+            1630.12,
+            815.88
+          ]
+        },
+        {
+          "seconds": 6.133,
+          "box": [
+            1462.62,
+            565.93,
+            1680.67,
+            774.01
+          ]
+        },
+        {
+          "seconds": 6.2,
+          "box": [
+            1463.0,
+            565.63,
+            1693.89,
+            765.29
+          ]
+        },
+        {
+          "seconds": 6.333,
+          "box": [
+            1463.28,
+            562.76,
+            1711.64,
+            759.72
+          ]
+        },
+        {
+          "seconds": 6.467,
+          "box": [
+            1466.39,
+            559.19,
+            1732.72,
+            744.99
+          ]
+        },
+        {
+          "seconds": 6.733,
+          "box": [
+            1477.4,
+            556.33,
+            1765.51,
+            731.07
+          ]
+        },
+        {
+          "seconds": 7.0,
+          "box": [
+            1503.89,
+            544.73,
+            1840.37,
+            715.52
+          ]
+        },
+        {
+          "seconds": 7.6,
+          "box": [
+            1584.26,
+            541.76,
+            1919.81,
+            695.1
+          ]
+        }
+      ]
+    }
+  ],
+  "wait_checks": [],
+  "queue_samples": [],
+  "excluded_vehicles": [
+    {
+      "vehicle_id": "stationary_north",
+      "description": "North car stationary behind the pole in the reviewed prefix. No genuine entry before 80s; box jitter must not create one.",
+      "anchors": [
+        {
+          "seconds": 67.933,
+          "box": [
+            649.21,
+            503.02,
+            707.84,
+            546.06
+          ]
+        },
+        {
+          "seconds": 68.933,
+          "box": [
+            649.98,
+            486.66,
+            717.93,
+            555.59
+          ]
+        },
+        {
+          "seconds": 74.933,
+          "box": [
+            660.15,
+            516.28,
+            729.51,
+            567.39
+          ]
+        },
+        {
+          "seconds": 79.933,
+          "box": [
+            661.18,
+            513.85,
+            729.31,
+            566.74
+          ]
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Only the three selected journeys are labelled; whole-video detection/count accuracy is unmeasured.",
+    "Exact stop-line crossing times have not been manually labelled. Preserving history does not establish waiting-time accuracy.",
+    "Occluded or merged detections are not labelled as new physical vehicles."
+  ]
+}

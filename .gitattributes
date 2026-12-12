@@ -1,0 +1,3 @@
+assigment_2/data/videos/screencast-from-2026-12-10-20-26-27.mp4 filter=lfs diff=lfs merge=lfs -text
+assigment_2/data/videos/screencast-from-2026-12-10-20-26-27_short.mp4 filter=lfs diff=lfs merge=lfs -text
+assigment_2/outputs/daylight_submission/annotated.mp4 filter=lfs diff=lfs merge=lfs -text

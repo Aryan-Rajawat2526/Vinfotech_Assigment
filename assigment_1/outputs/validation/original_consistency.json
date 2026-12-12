@@ -1,0 +1,74 @@
+{
+  "rows": 6,
+  "source_names_match": true,
+  "summary_sha256": "89def982f8a96fb49b4e09bd588f19981c9de65efa5fda421f3507278da7404c",
+  "results": [
+    {
+      "image": "test_01.png",
+      "verdict": "NOT OK",
+      "faults": [
+        "output_retainer"
+      ],
+      "checks": 27,
+      "csv_matches": true,
+      "annotation_matches_pixels": true,
+      "input_sha256": "fdcdb6cdc774ff89899d48175654dc9a5dfa2d325a91c374e48602190838c730",
+      "annotation_sha256": "16ffb08a17ffe2fddf54323217a8a20c8921f9812f3deb95351e09f3bb8acce8"
+    },
+    {
+      "image": "test_02.png",
+      "verdict": "OK",
+      "faults": [],
+      "checks": 27,
+      "csv_matches": true,
+      "annotation_matches_pixels": true,
+      "input_sha256": "bde7746e2e1b2770dd7caef35ed0c6b14ee0b16a20317ec20fb78b57242e276d",
+      "annotation_sha256": "1c04722db6a14206d8222f11c5d4f3ded785462d807774ad588b4554f8fecd1c"
+    },
+    {
+      "image": "test_03.png",
+      "verdict": "OK",
+      "faults": [],
+      "checks": 27,
+      "csv_matches": true,
+      "annotation_matches_pixels": true,
+      "input_sha256": "3bc9eba43bf05664669d8bb8b9719a390c8a2a96307f8cfb08f82c7af229f428",
+      "annotation_sha256": "6fdcece896046d0fa5c5794e87b77868d95ddf3d7b7e296ab4820c0235ae4fb9"
+    },
+    {
+      "image": "test_04.png",
+      "verdict": "NOT OK",
+      "faults": [
+        "idler_circlip"
+      ],
+      "checks": 27,
+      "csv_matches": true,
+      "annotation_matches_pixels": true,
+      "input_sha256": "b58fafde1208185197b6dcb7101e99ee98e9b585b6cd64531d8179d4fb98607b",
+      "annotation_sha256": "d5031e5f31625db1df77032f97d10bf54fac851ba27d765c489c58aba36ba863"
+    },
+    {
+      "image": "test_05.png",
+      "verdict": "OK",
+      "faults": [],
+      "checks": 27,
+      "csv_matches": true,
+      "annotation_matches_pixels": true,
+      "input_sha256": "d50aea96bbfacf113cf97fcf913385becb5039d56aa455ce2c3396cdf68e35c1",
+      "annotation_sha256": "17899098ca193058c36fb13139314a60076035f2e73b7fd5ab96a47c7e976c40"
+    },
+    {
+      "image": "test_06.png",
+      "verdict": "NOT OK",
+      "faults": [
+        "idler_gear",
+        "idler_circlip"
+      ],
+      "checks": 27,
+      "csv_matches": true,
+      "annotation_matches_pixels": true,
+      "input_sha256": "1382e1671a5278e3907ba78dd71467ef20be166ca3d9735a1b5ded7a2be6a73e",
+      "annotation_sha256": "299a084ec64e0c100270ef0d294562595e4c23a87b1a18b3b2ac17febfe448f9"
+    }
+  ]
+}

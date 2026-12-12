@@ -1,0 +1,34 @@
+{
+  "changed_existing_files": [
+    ".gitignore",
+    "README.md",
+    "tests/test_journeys.py",
+    "tests/test_identity_recovery.py"
+  ],
+  "original_test_methods_preserved": 179,
+  "original_assertions_and_expected_labels_unchanged": true,
+  "new_provenance_tests": 3,
+  "test_counts": {
+    "run": 182,
+    "passed": 182,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "full_video_rerun": false,
+  "algorithm_files_unchanged": true,
+  "prefix_frames_verified_identical": 2400,
+  "final_outputs_unchanged": {
+    "annotated.mp4": {
+      "sha256_before": "c6be7a5fb2d2a3a12dd694524df6143d543a9f86f44f7e874b42399a1895dd23",
+      "sha256_after": "c6be7a5fb2d2a3a12dd694524df6143d543a9f86f44f7e874b42399a1895dd23",
+      "unchanged": true
+    },
+    "results.json": {
+      "sha256_before": "6179c247bfa1914faff2bfa24f098e31cd1fbb7ddf345feb55352d386527a21d",
+      "sha256_after": "6179c247bfa1914faff2bfa24f098e31cd1fbb7ddf345feb55352d386527a21d",
+      "unchanged": true
+    }
+  },
+  "scope": "Short/prefix development regressions only; no independent physical-accuracy measurement."
+}

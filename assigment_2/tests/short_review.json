@@ -1,0 +1,36 @@
+{
+  "source_file": "Screencast from 2026-12-10 22-16-05-short.webm",
+  "basis": "Manual review of raw source frames at one-second intervals, with closer inspection of individual vehicles. Development footage, not an independent held-out benchmark.",
+  "detection_region_xyxy": [450, 480, 1660, 920],
+  "detection_scope": "All visible vehicle boxes whose bottom-centre lies in the rectangular review region on five raw frames. Includes stationary vehicles. IoU >= 0.5, vehicle-level rather than class-specific matching.",
+  "detection_frames": [
+    {"seconds": 0, "boxes": [[450, 418, 531, 503], [581, 588, 687, 685], [811, 650, 940, 776], [1004, 678, 1175, 792], [1231, 728, 1400, 839], [950, 558, 1059, 626], [1297, 539, 1456, 596], [1420, 542, 1587, 616], [1515, 566, 1676, 640]]},
+    {"seconds": 30, "boxes": [[615, 478, 699, 548], [1422, 541, 1586, 614], [1511, 567, 1679, 641], [1368, 600, 1616, 687]]},
+    {"seconds": 60, "boxes": [[482, 329, 700, 537], [499, 479, 583, 568], [1095, 764, 1269, 877]]},
+    {"seconds": 90, "boxes": [[493, 510, 566, 579], [676, 548, 792, 648], [765, 433, 937, 618], [1111, 755, 1277, 875], [698, 454, 778, 520]]},
+    {"seconds": 120, "boxes": [[408, 601, 648, 703], [1360, 542, 1535, 618], [1481, 566, 1667, 646], [1490, 769, 1736, 900], [507, 483, 575, 542], [569, 432, 641, 491]]}
+  ],
+  "turning_scope": "All manually identified North-entry traversals with both gate crossings visible in the reviewed 0-115 second interval. Other arms and clip-boundary partial journeys are outside this numerical cohort.",
+  "turning_movements": [
+    {"description": "white van", "entry": "North", "exit": "South", "entry_window": [0, 3], "exit_window": [3, 7]},
+    {"description": "grey pickup turning across junction", "entry": "North", "exit": "East", "entry_window": [4, 9], "exit_window": [9, 14]},
+    {"description": "red sedan", "entry": "North", "exit": "South", "entry_window": [10, 13], "exit_window": [13, 17]},
+    {"description": "red pickup", "entry": "North", "exit": "East", "entry_window": [23, 27], "exit_window": [28, 33]},
+    {"description": "dark Jeep partly obscured by pole", "entry": "North", "exit": "South", "entry_window": [27, 31], "exit_window": [31, 35]},
+    {"description": "white curb-lane crossover", "entry": "North", "exit": "West", "entry_window": [70, 74], "exit_window": [73, 78]},
+    {"description": "large silver articulated truck, one towing unit", "entry": "North", "exit": "South", "entry_window": [73, 78], "exit_window": [79, 85]},
+    {"description": "dark car following articulated truck", "entry": "North", "exit": "South", "entry_window": [78, 82], "exit_window": [83, 88]},
+    {"description": "dark crossover following first car", "entry": "North", "exit": "South", "entry_window": [81, 85], "exit_window": [86, 90]},
+    {"description": "yellow school bus", "entry": "North", "exit": "South", "entry_window": [84, 88], "exit_window": [89, 94]},
+    {"description": "black pickup alongside red box truck", "entry": "North", "exit": "South", "entry_window": [87, 91], "exit_window": [92, 97]},
+    {"description": "maroon crossover behind black pickup", "entry": "North", "exit": "South", "entry_window": [90, 94], "exit_window": [94, 99]},
+    {"description": "teal car in curb lane", "entry": "North", "exit": "West", "entry_window": [89, 93], "exit_window": [91, 95]},
+    {"description": "red box truck waiting within junction before turn", "entry": "North", "exit": "East", "entry_window": [82, 100], "exit_window": [103, 108]},
+    {"description": "white Jeep following red box truck", "entry": "North", "exit": "East", "entry_window": [99, 104], "exit_window": [105, 110]},
+    {"description": "dark grey car before blue car", "entry": "North", "exit": "South", "entry_window": [102, 107], "exit_window": [106, 110]},
+    {"description": "blue car", "entry": "North", "exit": "South", "entry_window": [107, 111], "exit_window": [110, 114]},
+    {"description": "grey tall SUV after blue car", "entry": "North", "exit": "South", "entry_window": [109, 113], "exit_window": [112, 116]},
+    {"description": "second black pickup after maroon crossover; confirmed separately in raw frames 94-98", "entry": "North", "exit": "South", "entry_window": [93, 96], "exit_window": [96, 100]}
+  ],
+  "limits": ["The detector samples are small and do not measure tiny distant vehicles or all source frames.", "Turning windows are manually reviewed approximate intervals, not sub-frame ground truth.", "This review does not establish overall 90% accuracy, queue/wait accuracy, or performance on unseen recordings."]
+}

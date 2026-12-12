@@ -1,0 +1,5 @@
+# Root rules cover environments, local settings, caches and temporary files.
+# Keep the original company results and executed verification evidence.
+outputs/*
+!outputs/test/
+!outputs/validation/

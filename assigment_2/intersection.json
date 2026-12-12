@@ -1,0 +1,80 @@
+{
+  "scene": "Shared fixed intersection view, 1920x1080; reuse only with the same camera framing",
+  "model": "yolo11n.pt",
+  "image_size": 960,
+  "confidence": 0.1,
+  "iou": 0.5,
+  "vehicle_classes": [1, 2, 3, 5, 7],
+  "analysis_fps": 10,
+  "output_fps": 30,
+  "output_width": 1280,
+  "torch_threads": 4,
+  "motion_window_seconds": 1.0,
+  "stationary_height_per_second": 0.08,
+  "stop_confirm_seconds": 3.0,
+  "exit_confirm_seconds": 0.3,
+  "minimum_travel_heights": 1.0,
+  "max_track_gap_seconds": 8.0,
+  "tracker": {
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "track_buffer_seconds": 3.0,
+    "match_thresh": 0.8,
+    "fuse_score": false
+  },
+  "recording": {
+    "source_file": null,
+    "daylight": null,
+    "fixed_view_until_seconds": null,
+    "verified_cycle_boundaries_seconds": []
+  },
+  "recordings": {
+    "screencast-from-2026-12-10-20-26-27_short.mp4": {
+      "daylight": true,
+      "fixed_view_until_seconds": null,
+      "verified_cycle_boundaries_seconds": []
+    },
+    "screencast-from-2026-12-10-20-26-27.mp4": {
+      "daylight": true,
+      "fixed_view_until_seconds": null,
+      "verified_cycle_boundaries_seconds": [10, 92, 172, 252],
+      "cycle_review_basis": "Manually reviewed the same visible signal head at pixels x=925..965, y=370..425. Red at 9/91/171/251s and green at 10/92/172/252s; onsets have one-second sampling uncertainty."
+    }
+  },
+  "intersection": [[0.234375, 0.574074], [0.494792, 0.444444], [0.864583, 0.703704], [0.322917, 0.879630]],
+  "arms": {
+    "North": {
+      "zone": [[0.078125, 0.037037], [0.208333, 0.037037], [0.494792, 0.444444], [0.234375, 0.574074], [0.145833, 0.277778]],
+      "queue_zone": [[0.114583, 0.092593], [0.156250, 0.069444], [0.453125, 0.495370], [0.255208, 0.569444], [0.151042, 0.291667]],
+      "stop_line": [[0.23177083, 0.54629630], [0.40833333, 0.51759259]],
+      "stop_line_basis": "Manually marked worn white stop bar before the North zebra crossing; bottom-centre boxes approximate road contact.",
+      "gate": [[0.234375, 0.574074], [0.494792, 0.444444]],
+      "queue_view_complete": false
+    },
+    "South": {
+      "zone": [[0.322917, 0.879630], [0.864583, 0.703704], [1.0, 0.833333], [1.0, 1.0], [0.322917, 1.0]],
+      "queue_zone": [[0.552083, 0.736111], [0.781250, 0.726852], [1.0, 0.944444], [1.0, 1.0], [0.671875, 1.0]],
+      "stop_line": [[0.58072917, 0.83240741], [0.77343750, 0.77962963]],
+      "stop_line_basis": "Manually marked worn white stop bar before the South zebra crossing, extended along the same bar across the faded section; bottom-centre boxes approximate road contact.",
+      "gate": [[0.864583, 0.703704], [0.322917, 0.879630]],
+      "queue_view_complete": false
+    },
+    "East": {
+      "zone": [[0.494792, 0.444444], [1.0, 0.416667], [1.0, 0.833333], [0.864583, 0.703704]],
+      "queue_zone": [[0.494792, 0.444444], [1.0, 0.425926], [1.0, 0.620370], [0.864583, 0.703704]],
+      "stop_line": [[0.71250000, 0.53703704], [0.76666667, 0.59814815]],
+      "stop_line_basis": "Manually marked visible diagonal stop bar before the East zebra crossing; bottom-centre boxes approximate road contact.",
+      "gate": [[0.494792, 0.444444], [0.864583, 0.703704]],
+      "queue_view_complete": false
+    },
+    "West": {
+      "zone": [[0.0, 0.601852], [0.234375, 0.574074], [0.322917, 0.879630], [0.0, 0.925926]],
+      "queue_zone": [[0.0, 0.689815], [0.312500, 0.638889], [0.322917, 0.833333], [0.0, 0.898148]],
+      "stop_line": [[0.14479167, 0.67685185], [0.16666667, 0.79444444]],
+      "stop_line_basis": "Manually marked worn white stop bar before the West zebra crossing; bottom-centre boxes approximate road contact.",
+      "gate": [[0.322917, 0.879630], [0.234375, 0.574074]],
+      "queue_view_complete": false
+    }
+  }
+}
